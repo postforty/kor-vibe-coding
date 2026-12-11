@@ -94,12 +94,12 @@ npm install @langchain/core @langchain/openai @langchain/community @langchain/la
 ## 6. 환경 변수 구성 (`.env.local` & Vercel Environment Variables)
 
 ```env
-# Supabase
+# Supabase (최신 API 키 체계)
 NEXT_PUBLIC_SUPABASE_URL="https://supabase.co"
-NEXT_PUBLIC_SUPABASE_ANON_KEY="your-anon-key"
-SUPABASE_SERVICE_ROLE_KEY="your-service-role-key" # 서버(Route Handler) 전용, 외부 노출 금지
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY="sb_publishable_..."
+SUPABASE_SECRET_KEY="sb_secret_..." # 서버(Route Handler) 전용, 외부 노출 금지
 
-# LLM & Embedding Provider (예: OpenAI)
+# LLM & Embedding Provider
 OPENAI_API_KEY="sk-..."
 ```
 
